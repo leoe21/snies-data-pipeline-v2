@@ -1,0 +1,34 @@
+# Mapa alias -> columna canónica.
+# El nombre crudo se normaliza (minúsculas, sin tildes, no alfanumérico -> "_")
+# ANTES de buscarlo aquí. Se busca primero en el bloque del grupo, luego en _comunes.
+# Este archivo lo completa el agente `etl-homologacion` a partir de los perfiles reales.
+# Lo de abajo es un punto de partida, NO una lista verificada.
+
+_comunes:
+  codigo_institucion: [codigo_de_la_institucion, cod_ies, codigo_ies, codigo_institucion]
+  nombre_institucion: [institucion_de_educacion_superior_ies, ies, nombre_institucion]
+  principal_seccional: [principal_o_seccional]
+  sector_ies: [sector_ies, sector]
+  caracter_ies: [caracter_ies, caracter_academico]
+  codigo_snies_programa: [codigo_snies_del_programa, codigo_snies, id_programa]
+  nombre_programa: [programa_academico, programa]
+  nivel_academico: [nivel_academico]
+  nivel_formacion: [nivel_de_formacion]
+  metodologia: [metodologia]
+  area_conocimiento: [area_de_conocimiento]
+  nucleo_basico_conocimiento: [nucleo_basico_del_conocimiento, nbc]
+  codigo_departamento: [codigo_del_departamento_ies, id_departamento]
+  departamento: [departamento_de_domicilio_de_la_ies, departamento]
+  codigo_municipio: [codigo_del_municipio_ies, id_municipio]
+  municipio: [municipio_de_domicilio_de_la_ies, municipio]
+  sexo: [sexo, genero]
+  anio: [ano, anio, year]
+  semestre: [semestre]
+
+matriculados: {}
+matriculados_primer_curso: {}
+admitidos: {}
+inscritos: {}
+graduados: {}
+docentes: {}
+administrativos: {}

@@ -1,0 +1,16 @@
+# Claude
+.claude/
+CLAUDE.md
+PROMPT_CLAUDE_CODE.md
+PROMPT_FASE1_DESCARGA.md
+
+.env
+data/
+Bases_consolidadas/
+logs/
+__pycache__/
+.venv/
+*.parquet
+*.xlsx
+*.xlsb
+.DS_Store
